@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<!-- English (default) string resources for Push-Up Tracker -->
+<strings>
+    <!-- App meta -->
+    <string id="AppName">Push-Up Tracker</string>
+    <string id="AppVersion">v1.0.0</string>
+
+    <!-- Main screen -->
+    <string id="LabelTotal">Total</string>
+    <string id="LabelGoal">Goal</string>
+    <string id="LabelRemaining">Remaining</string>
+    <string id="LabelToday">Today</string>
+    <string id="LabelAvg7d">7d avg</string>
+    <string id="LabelProgress">Progress</string>
+    <string id="LabelDaysLeft">days left</string>
+    <string id="LabelNeed">Need</string>
+    <string id="LabelCurrent">Current</string>
+    <string id="LabelPerDay">/day</string>
+
+    <!-- Quick add screen -->
+    <string id="AddPushUps">ADD PUSH-UPS</string>
+    <string id="LabelCustom">Custom</string>
+    <string id="LabelUndo">Undo</string>
+    <string id="MsgUndone">↩ Undone</string>
+
+    <!-- Graph screen -->
+    <string id="DailyPushUps">DAILY PUSH-UPS</string>
+    <string id="LabelBest">Best</string>
+    <string id="LabelAvg">Avg</string>
+    <string id="LabelDays">days</string>
+
+    <!-- Milestone screen -->
+    <string id="MilestoneBang">MILESTONE!</string>
+    <string id="MilestonePhoto">Take a progress photo</string>
+    <string id="MilestoneDismiss">Any button to dismiss</string>
+    <string id="MilestoneCamera">[camera]</string>
+
+    <!-- Settings -->
+    <string id="SettingsTitle">Settings</string>
+    <string id="SetGoalType">Goal Type</string>
+    <string id="SetGoalCount">Target</string>
+    <string id="SetEndDate">End Date</string>
+    <string id="SetResetTracking">Reset Tracking</string>
+    <string id="SetResetAll">Reset ALL</string>
+    <string id="SetAbout">About</string>
+    <string id="SetGoalCount_sub">push-ups</string>
+    <string id="SetGoalDate">Goal: Date</string>
+    <string id="SetGoalCountLbl">Goal: Count</string>
+    <string id="SetEndDateNone">End Date: None</string>
+    <string id="SetResetTracking_sub">keeps goal</string>
+    <string id="SetResetAll_sub">clears settings</string>
+    <string id="TapToggle">tap to toggle</string>
+    <string id="TapChange">tap to change</string>
+
+    <!-- Confirmation -->
+    <string id="ConfirmReset">Reset tracking?</string>
+    <string id="ConfirmResetAll">Reset ALL data?</string>
+    <string id="ConfirmYes">Yes – confirm</string>
+    <string id="ConfirmNo">No – cancel</string>
+
+    <!-- Nav hints -->
+    <string id="HintGraphUp">▲ Graph</string>
+    <string id="HintAddDown">▼/● Add</string>
+    <string id="HintBackMain">BACK → Main</string>
+
+    <!-- Glance -->
+    <string id="GlancePushUps">PUSH-UPS</string>
+</strings>

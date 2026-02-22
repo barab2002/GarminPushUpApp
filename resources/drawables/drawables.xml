@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!-- Drawable resources for Push-Up Tracker                  -->
+<!-- App icon is a placeholder rectangle; replace with a     -->
+<!-- proper .png exported at the required resolutions for     -->
+<!-- production submission to the Garmin Connect IQ store.   -->
+<drawables>
+    <!--
+        The Connect IQ SDK expects launcher icons at:
+          resources/drawables/launcher_icon.png  (80x80 px for round watches)
+        For simulator testing this entry can be omitted.
+        Uncomment and add the file for device sideloading / store submission:
+    -->
+    <!-- <bitmap id="LauncherIcon" filename="launcher_icon.png"/> -->
+</drawables>

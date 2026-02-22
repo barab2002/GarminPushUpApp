@@ -1,0 +1,13 @@
+# Push-Up Tracker - monkey.jungle build configuration
+# Build: connectiq build --device fenix7pro --workspace .
+#
+# All devices share a single source tree and resource set.
+# Device-specific overrides can be added below if needed.
+
+project.manifest = manifest.xml
+
+base.sourcePath = source
+base.resourcePath = resources;resources/strings;resources/drawables;resources/menus
+
+# Hebrew language resources (layered on top of base English)
+heb.resourcePath = resources/strings-heb

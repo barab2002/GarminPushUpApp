@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<!-- Push-Up Tracker - Garmin Connect IQ App
+     Targets: Fenix 7 Pro family and compatible round-screen devices
+     Min SDK: 4.0.0 (supports Glance, Menu2, Application.Storage)
+-->
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application
+        entry="PushUpApp"
+        id="a3b9d4e6-2f1c-4a5b-8e7d-9c0f3b2a1d4e"
+        launchType="System.LAUNCH_TYPE_USER"
+        minSdkVersion="4.0.0"
+        name="@Strings.AppName"
+        type="app"
+        version="1.0.0">
+
+        <!-- Target devices: Fenix 7 Pro family + compatible round-screen -->
+        <iq:products>
+            <!-- Fenix 7 Pro family -->
+            <iq:product id="fenix7pro"/>
+            <iq:product id="fenix7xpro"/>
+            <iq:product id="fenix7spro"/>
+            <!-- Epix Pro family -->
+            <iq:product id="epix2pro"/>
+            <!-- Forerunner 965 -->
+            <iq:product id="fr965"/>
+            <!-- Venu 3 -->
+            <iq:product id="venu3"/>
+        </iq:products>
+
+        <iq:permissions>
+            <!-- Mode A (Standalone) requires no special permissions.             -->
+            <!-- Uncomment below for Mode B (phone companion communication):     -->
+            <!-- <iq:uses-permission id="Communication"/>                         -->
+        </iq:permissions>
+
+        <iq:languages>
+            <iq:language>eng</iq:language>
+            <iq:language>heb</iq:language>
+        </iq:languages>
+
+    </iq:application>
+</iq:manifest>

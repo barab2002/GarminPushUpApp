@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<!-- Hebrew (he-IL) string resources for Push-Up Tracker     -->
+<!-- Only user-visible strings are translated here.          -->
+<!-- Strings not overridden here fall back to English.       -->
+<strings>
+    <!-- App meta -->
+    <string id="AppName">מעקב שכיבות שמיכה</string>
+
+    <!-- Main screen -->
+    <string id="LabelTotal">סה"כ</string>
+    <string id="LabelGoal">יעד</string>
+    <string id="LabelRemaining">נותרו</string>
+    <string id="LabelToday">היום</string>
+    <string id="LabelAvg7d">ממוצע 7י</string>
+    <string id="LabelProgress">התקדמות</string>
+    <string id="LabelDaysLeft">ימים נותרו</string>
+    <string id="LabelNeed">נדרש</string>
+    <string id="LabelCurrent">נוכחי</string>
+    <string id="LabelPerDay">/יום</string>
+
+    <!-- Quick add screen -->
+    <string id="AddPushUps">הוסף שכיבות</string>
+    <string id="LabelCustom">מותאם</string>
+    <string id="LabelUndo">בטל</string>
+    <string id="MsgUndone">↩ בוטל</string>
+
+    <!-- Graph screen -->
+    <string id="DailyPushUps">שכיבות יומיות</string>
+    <string id="LabelBest">שיא</string>
+    <string id="LabelAvg">ממוצע</string>
+    <string id="LabelDays">ימים</string>
+
+    <!-- Milestone screen -->
+    <string id="MilestoneBang">אבן דרך!</string>
+    <string id="MilestonePhoto">צלם תמונת התקדמות</string>
+    <string id="MilestoneDismiss">לחץ כל כפתור לסגירה</string>
+
+    <!-- Settings -->
+    <string id="SettingsTitle">הגדרות</string>
+    <string id="SetGoalType">סוג יעד</string>
+    <string id="SetGoalCount">יעד</string>
+    <string id="SetEndDate">תאריך סיום</string>
+    <string id="SetResetTracking">אפס מעקב</string>
+    <string id="SetResetAll">אפס הכל</string>
+    <string id="SetAbout">אודות</string>
+    <string id="SetGoalDate">יעד: תאריך</string>
+    <string id="SetGoalCountLbl">יעד: כמות</string>
+    <string id="SetEndDateNone">תאריך סיום: ללא</string>
+
+    <!-- Confirmation -->
+    <string id="ConfirmReset">לאפס מעקב?</string>
+    <string id="ConfirmResetAll">לאפס את הכל?</string>
+    <string id="ConfirmYes">כן - אשר</string>
+    <string id="ConfirmNo">לא - בטל</string>
+
+    <!-- Glance -->
+    <string id="GlancePushUps">שכיבות שמיכה</string>
+</strings>
